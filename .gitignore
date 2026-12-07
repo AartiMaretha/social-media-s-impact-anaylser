@@ -1,0 +1,46 @@
+# Node / Frontend dependencies & build outputs
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+# Python virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python cache & compiled bytecode
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+**/.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment & secret files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE & editor directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
